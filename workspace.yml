@@ -1,0 +1,16 @@
+opencollection: 1.0.0
+info:
+  name: "prodchecks"
+  type: workspace
+
+collections:
+  - name: "Pismo API Collection"
+    path: "collections/Pismo API Collection"
+  - name: "Auth Types Demo"
+    path: "collections/Auth Types Demo"
+  - name: "Runner"
+    path: "collections/Runner"
+
+specs:
+
+docs: ''
